@@ -1,0 +1,68 @@
+/*
+ * Hit Factory Live Dashboard
+ * 
+ * Real-time campaign monitoring and trend tracking
+ */
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hit Factory Dashboard | AGF</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+    .glass-panel { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body class="bg-gray-900 text-white">
+  <div id="app">
+    <header class="gradient-bg shadow-lg">
+      <div class="container mx-auto px-6 py-4">
+        <h1 class="text-3xl font-bold">🎵 Hit Factory</h1>
+        <p class="text-purple-200">AGF Closed-Loop Music Promotion System</p>
+      </div>
+    </header>
+    
+    <main class="container mx-auto px-6 py-8">
+      <!-- Stats Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div class="glass-panel rounded-xl p-6 shadow-lg">
+          <h3 class="text-gray-500 text-sm">Active Campaigns</h3>
+          <p id="active-campaigns" class="text-4xl font-bold mt-2">3</p>
+        </div>
+        <div class="glass-panel rounded-xl p-6 shadow-lg">
+          <h3 class="text-gray-500 text-sm">Avg Performance Lift</h3>
+          <p id="perf-lift" class="text-4xl font-bold text-green-400 mt-2">+35%</p>
+        </div>
+        <div class="glass-panel rounded-xl p-6 shadow-lg">
+          <h3 class="text-gray-500 text-sm">Top Trending</h3>
+          <p id="top-trend" class="text-lg font-bold mt-2">Loading...</p>
+        </div>
+        <div class="glass-panel rounded-xl p-6 shadow-lg">
+          <h3 class="text-gray-500 text-sm">Total Budget</h3>
+          <p id="total-budget" class="text-4xl font-bold mt-2">$425K</p>
+        </div>
+      </div>
+      
+      <!-- Campaigns -->
+      <div class="glass-panel rounded-xl p-6 mb-8">
+        <h2 class="text-2xl font-bold mb-4">🚀 Active Campaigns</h2>
+        <div id="campaigns-list" class="space-y-4">
+          <p class="text-gray-500">Loading campaigns...</p>
+        </div>
+      </div>
+      
+      <!-- Demos -->
+      <div class="glass-panel rounded-xl p-6">
+        <h2 class="text-2xl font-bold mb-4">🎤 AI Demo Variations</h2>
+        <div id="demos-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <p class="text-gray-500">No demos generated yet</p>
+        </div>
+      </div>
+    </main>
+  </div>
+</BODY>
+</HTML>
